@@ -1,2 +1,3 @@
 /data/*
-!/data/bitcoin.conf
+!/data/bitcoin.testnet.conf
+!/data/bitcoin.mainnet.conf
